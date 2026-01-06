@@ -305,7 +305,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Project Link: [https://github.com/yourusername/esp32-beehive-monitor](https://github.com/yourusername/esp32-beehive-monitor)
+Project Link: [esp32 Beehive Monitor](https://github.com/lebu7/esp32-beehive-monitor)
 
 ---
 
