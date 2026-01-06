@@ -79,7 +79,7 @@ Install ESP32 board support in Arduino IDE:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/esp32-beehive-monitor.git
+git clone https://github.com/lebu7/esp32-beehive-monitor.git
 cd esp32-beehive-monitor
 ```
 
