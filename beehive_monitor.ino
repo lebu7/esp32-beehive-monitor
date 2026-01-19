@@ -24,8 +24,8 @@
    - Configure WIFI_SSID and WIFI_PASS below
    - Adjust pin assignments for your wiring
    - This is a starter, production usage requires calibrations (HX711), MQ135 calibration, and robust SIM800 handlingDefault Login:
-   - User: admin
-   - Pass: admin
+   - User: admin ~ set as the default but you can change from the credentials section
+   - Pass: admin ~ set as the default but you can change from the credentials section
 */
 
 #include <WiFi.h>
@@ -41,12 +41,12 @@
 #include "time.h"
 
 // -------------------- USER CONFIG --------------------
-const char* WIFI_SSID = "Wifi Name";
-const char* WIFI_PASS = "Wifi password";
+const char* WIFI_SSID = "Wifi Name";       // Replace with your network name
+const char* WIFI_PASS = "Wifi password";   // Replace with the network password
 
 // --- LOGIN CREDENTIALS ---
-const char* login_user = "admin";
-const char* login_pass = "admin";
+const char* login_user = "admin"; // set to your desire 
+const char* login_pass = "admin"; // set to your desire
 
 // Time settings
 const char* ntpServer = "pool.ntp.org";
@@ -54,7 +54,7 @@ const long  gmtOffset_sec = 10800;
 const int   daylightOffset_sec = 0;
 
 // SMS recipient (Default fallback)
-const char* SMS_RECIPIENT = "+1234567890";
+const char* SMS_RECIPIENT = "+254700000000";    // set your default fallback SMS recipient
 
 // Pins
 #define DHTPIN 4
@@ -91,7 +91,7 @@ float humidity = 0.0;
 float weight = 0.0;
 int mq135_raw = 0;
 
-// Settings Variables
+// Settings Variables (defaults, can be changed from the dash)
 String activePhoneNumber = "+254700000000"; 
 float lim_temp = 40.0;
 float lim_hum = 85.0;
